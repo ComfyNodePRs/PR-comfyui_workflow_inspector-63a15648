@@ -1,0 +1,7 @@
+# debug artifacts
+dump_meta.py
+sample-meta.json
+__pycache__/
+*.pyc
+CLAUDE.md
+docs/PLAN.md
